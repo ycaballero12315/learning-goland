@@ -6,3 +6,4 @@ while(count<=10):
     count += 1
 
 print(total)
+print(sum(range(1,11)))
